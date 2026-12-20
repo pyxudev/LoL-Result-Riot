@@ -88,6 +88,7 @@ LIMIT = Throttle()
 
 class Riot:
     def __init__(self, token, platform, stop, status):
+        token = token.strip()
         validate_key(token)
         self.platform = platform
         self.host = ROUTES[platform] + ".api.riotgames.com"
